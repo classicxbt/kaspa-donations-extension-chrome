@@ -6,6 +6,12 @@ Kaspa Donations is a free, open-source browser extension for Chromium-based brow
 
 Simple, lightweight, and direct!
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/classicxbt/kaspa-donations-extension-chrome/refs/heads/main/images/thumbnail.webp" alt="Kaspa Donations Extension" title="Kaspa Donations Extension"/>
+
+</div>
+
 ## Features
 
 - Easy Kaspa donations
